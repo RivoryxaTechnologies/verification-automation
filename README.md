@@ -10,9 +10,9 @@ The pinned jobs are:
 
 | Example | Commit | Verification focus |
 | --- | --- | --- |
-| [ready-valid-verification](https://github.com/Rivoryxa-Technologies/ready-valid-verification) | `7c4c1913d7db92192b13de47dcb666f445c4717e` | ready/valid stability and ordering |
-| [reset-recovery-verification](https://github.com/Rivoryxa-Technologies/reset-recovery-verification) | `66555fcb2a060e9269dbc464d6b20fc1cfb3415e` | reset flush and recovery |
-| [round-robin-verification](https://github.com/Rivoryxa-Technologies/round-robin-verification) | `049b015a782d48ae3ed491a2ef102147e7906705` | arbitration safety and fairness |
+| [ready-valid-verification](https://github.com/rivoryxatechnologies/ready-valid-verification) | `7c4c1913d7db92192b13de47dcb666f445c4717e` | ready/valid stability and ordering |
+| [reset-recovery-verification](https://github.com/rivoryxatechnologies/reset-recovery-verification) | `66555fcb2a060e9269dbc464d6b20fc1cfb3415e` | reset flush and recovery |
+| [round-robin-verification](https://github.com/rivoryxatechnologies/round-robin-verification) | `049b015a782d48ae3ed491a2ef102147e7906705` | arbitration safety and fairness |
 
 ## Run from a fresh clone
 
@@ -96,11 +96,11 @@ See [the independent reproduction](recorded/2026-09-15/README.md) for the comple
 
 This repository is one public example. The method it demonstrates is applied to
 real OpenHW CORE-V issues in
-[core-v-investigation-reports](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports):
+[core-v-investigation-reports](https://github.com/rivoryxatechnologies/core-v-investigation-reports):
 sixteen public GitHub issues taken to a disposition, each with its evidence,
 proof scope and limits written down.
 
 All examples are listed on the
-[Rivoryxa Technologies profile](https://github.com/Rivoryxa-Technologies).
+[Rivoryxa Technologies profile](https://github.com/rivoryxatechnologies).
 
 Website: [rivoryxatechnologies.com](https://www.rivoryxatechnologies.com/), with worked case studies and the services we offer.
